@@ -3,8 +3,8 @@
 // Jana hash anda sendiri dalam Amali 2
 
 return [
-    'ali@example.com' => [
+    'hairil@example.com' => [
         'name' => 'Hairil Ashraf Daniel',
-        'hash' => '$2y$12$5VPr0iEF272i5TgKNosR4ONRwmgAizbi138GYJhIgk4I6.APYBzc2',
-    ],
+        'hash' => '$2y$12$iTb2Kpvfx/In72fhMd.8jeSRTtO4gIUcQhxjpJr5yEwdCU2oMUgaO',
+        ],
 ];
