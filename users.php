@@ -5,6 +5,6 @@
 return [
     'hairil@example.com' => [
         'name' => 'Hairil Ashraf Daniel',
-        'hash' => '$2y$12$iTb2Kpvfx/In72fhMd.8jeSRTtO4gIUcQhxjpJr5yEwdCU2oMUgaO',
+        'hash' => '$2y$12$DvZZOHrMHcY4BDDmQtA9VOa2rZHMQyiLSCciYAOfLK0Q2SY89LbkO',
         ],
 ];
